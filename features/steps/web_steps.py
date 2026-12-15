@@ -103,7 +103,10 @@ def step_impl(context, element_name):
 # id='clear-btn'. That allows us to lowercase the name and add '-btn'
 # to get the element id of any button
 ##################################################################
-
+@when('I press the "{button}" button')
+def step_impl(context, button):
+    button_id = button.lower().replace(' ', '_') + '-btn'
+    context.driver.find_element(By.ID, button_id).click()
 ## UPDATE CODE HERE ##
 
 ##################################################################
