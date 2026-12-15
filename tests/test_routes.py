@@ -192,7 +192,7 @@ class TestProductRoutes(TestCase):
         data = response.get_json()
         # logging.debug("data = %s", data)
         return len(data)
-        def test_update_product(self):
+     def test_update_product(self):
         """It should Update an existing Product"""
         test_product = ProductFactory()
         response = self.client.post(BASE_URL, json=test_product.serialize())
