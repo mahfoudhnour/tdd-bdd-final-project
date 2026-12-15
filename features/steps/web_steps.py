@@ -29,6 +29,7 @@ from behave import when, then
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import Select, WebDriverWait
 from selenium.webdriver.support import expected_conditions
+from compare import expect, ensure
 
 ID_PREFIX = 'product_'
 
